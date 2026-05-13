@@ -1,0 +1,11 @@
+Message[310] C:\PROGRAM FILES (X86)\MICROCHIP\MPASM SUITE\P16F877A.INC 1059 : Superseding current maximum RAM and RAM map.
+Message[305] C:\USERS\USER\DESKTOP\PROJECTEMBEDDEDSYSTEMS\ASSEMBLY\PROJECTRAINFALL.ASM 195 : Using default destination of 1 (file).
+Message[302] C:\USERS\USER\DESKTOP\PROJECTEMBEDDEDSYSTEMS\ASSEMBLY\PROJECTRAINFALL.ASM 234 : Register in operand not in bank 0.  Ensure that bank bits are correct.
+Message[302] C:\USERS\USER\DESKTOP\PROJECTEMBEDDEDSYSTEMS\ASSEMBLY\PROJECTRAINFALL.ASM 236 : Register in operand not in bank 0.  Ensure that bank bits are correct.
+Message[302] C:\USERS\USER\DESKTOP\PROJECTEMBEDDEDSYSTEMS\ASSEMBLY\PROJECTRAINFALL.ASM 238 : Register in operand not in bank 0.  Ensure that bank bits are correct.
+Message[302] C:\USERS\USER\DESKTOP\PROJECTEMBEDDEDSYSTEMS\ASSEMBLY\PROJECTRAINFALL.ASM 240 : Register in operand not in bank 0.  Ensure that bank bits are correct.
+Message[302] C:\USERS\USER\DESKTOP\PROJECTEMBEDDEDSYSTEMS\ASSEMBLY\PROJECTRAINFALL.ASM 242 : Register in operand not in bank 0.  Ensure that bank bits are correct.
+Message[302] C:\USERS\USER\DESKTOP\PROJECTEMBEDDEDSYSTEMS\ASSEMBLY\PROJECTRAINFALL.ASM 244 : Register in operand not in bank 0.  Ensure that bank bits are correct.
+Message[302] C:\USERS\USER\DESKTOP\PROJECTEMBEDDEDSYSTEMS\ASSEMBLY\PROJECTRAINFALL.ASM 246 : Register in operand not in bank 0.  Ensure that bank bits are correct.
+Warning[202] C:\USERS\USER\DESKTOP\PROJECTEMBEDDEDSYSTEMS\ASSEMBLY\PROJECTRAINFALL.ASM 340 : Argument out of range.  Least significant bits used.
+Warning[202] C:\USERS\USER\DESKTOP\PROJECTEMBEDDEDSYSTEMS\ASSEMBLY\PROJECTRAINFALL.ASM 347 : Argument out of range.  Least significant bits used.

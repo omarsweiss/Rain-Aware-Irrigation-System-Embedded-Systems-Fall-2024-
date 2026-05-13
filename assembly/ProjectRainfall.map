@@ -1,0 +1,174 @@
+MPLINK 4.49, Linker
+Linker Map File - Created Sat May 25 23:23:05 2024
+
+                                 Section Info
+                  Section       Type    Address   Location Size(Bytes)
+                ---------  ---------  ---------  ---------  ---------
+                   .org_0       code   0x000000    program   0x000000
+                   .org_1       code   0x000000    program   0x000002
+                   .org_2       code   0x000004    program   0x000442
+
+
+
+                              Program Memory Usage 
+                               Start         End      
+                           ---------   ---------      
+                            0x000000    0x000000      
+                            0x000004    0x000224      
+            546 out of 8454 program addresses used, program memory utilization is 6%
+
+
+
+                              Symbols - Sorted by Name
+                     Name    Address   Location    Storage File                     
+                ---------  ---------  ---------  --------- ---------                
+                  ADC_ISR   0x000042    program     static C:\Users\USER\Desktop\ProjectEmbeddedSystems\assembly\ProjectRainfall.asm
+                    BASIN   0x000051    program     static C:\Users\USER\Desktop\ProjectEmbeddedSystems\assembly\ProjectRainfall.asm
+            ChannelSwitch   0x00005c    program     static C:\Users\USER\Desktop\ProjectEmbeddedSystems\assembly\ProjectRainfall.asm
+           InitialiseTMR1   0x000074    program     static C:\Users\USER\Desktop\ProjectEmbeddedSystems\assembly\ProjectRainfall.asm
+           Initialization   0x00008e    program     static C:\Users\USER\Desktop\ProjectEmbeddedSystems\assembly\ProjectRainfall.asm
+                     LOOP   0x0000a9    program     static C:\Users\USER\Desktop\ProjectEmbeddedSystems\assembly\ProjectRainfall.asm
+                  LOOP5ms   0x00021b    program     static C:\Users\USER\Desktop\ProjectEmbeddedSystems\assembly\ProjectRainfall.asm
+                  LUTDIG0   0x000014    program     static C:\Users\USER\Desktop\ProjectEmbeddedSystems\assembly\ProjectRainfall.asm
+                  LUTDIG1   0x000009    program     static C:\Users\USER\Desktop\ProjectEmbeddedSystems\assembly\ProjectRainfall.asm
+                     N102   0x0001a2    program     static C:\Users\USER\Desktop\ProjectEmbeddedSystems\assembly\ProjectRainfall.asm
+                     N115   0x0001a9    program     static C:\Users\USER\Desktop\ProjectEmbeddedSystems\assembly\ProjectRainfall.asm
+                     N128   0x0001b0    program     static C:\Users\USER\Desktop\ProjectEmbeddedSystems\assembly\ProjectRainfall.asm
+                      N13   0x000171    program     static C:\Users\USER\Desktop\ProjectEmbeddedSystems\assembly\ProjectRainfall.asm
+                     N140   0x0001b7    program     static C:\Users\USER\Desktop\ProjectEmbeddedSystems\assembly\ProjectRainfall.asm
+                     N153   0x0001be    program     static C:\Users\USER\Desktop\ProjectEmbeddedSystems\assembly\ProjectRainfall.asm
+                     N166   0x0001c5    program     static C:\Users\USER\Desktop\ProjectEmbeddedSystems\assembly\ProjectRainfall.asm
+                     N179   0x0001cc    program     static C:\Users\USER\Desktop\ProjectEmbeddedSystems\assembly\ProjectRainfall.asm
+                     N191   0x0001d3    program     static C:\Users\USER\Desktop\ProjectEmbeddedSystems\assembly\ProjectRainfall.asm
+                     N204   0x0001da    program     static C:\Users\USER\Desktop\ProjectEmbeddedSystems\assembly\ProjectRainfall.asm
+                     N217   0x0001e1    program     static C:\Users\USER\Desktop\ProjectEmbeddedSystems\assembly\ProjectRainfall.asm
+                     N230   0x0001e8    program     static C:\Users\USER\Desktop\ProjectEmbeddedSystems\assembly\ProjectRainfall.asm
+                     N242   0x0001ef    program     static C:\Users\USER\Desktop\ProjectEmbeddedSystems\assembly\ProjectRainfall.asm
+                     N255   0x0001f6    program     static C:\Users\USER\Desktop\ProjectEmbeddedSystems\assembly\ProjectRainfall.asm
+                      N26   0x000178    program     static C:\Users\USER\Desktop\ProjectEmbeddedSystems\assembly\ProjectRainfall.asm
+                      N38   0x00017f    program     static C:\Users\USER\Desktop\ProjectEmbeddedSystems\assembly\ProjectRainfall.asm
+                      N51   0x000186    program     static C:\Users\USER\Desktop\ProjectEmbeddedSystems\assembly\ProjectRainfall.asm
+                      N64   0x00018d    program     static C:\Users\USER\Desktop\ProjectEmbeddedSystems\assembly\ProjectRainfall.asm
+                      N77   0x000194    program     static C:\Users\USER\Desktop\ProjectEmbeddedSystems\assembly\ProjectRainfall.asm
+                      N89   0x00019b    program     static C:\Users\USER\Desktop\ProjectEmbeddedSystems\assembly\ProjectRainfall.asm
+                       Q1   0x00011d    program     static C:\Users\USER\Desktop\ProjectEmbeddedSystems\assembly\ProjectRainfall.asm
+                       Q2   0x000132    program     static C:\Users\USER\Desktop\ProjectEmbeddedSystems\assembly\ProjectRainfall.asm
+                       Q3   0x000147    program     static C:\Users\USER\Desktop\ProjectEmbeddedSystems\assembly\ProjectRainfall.asm
+                       Q4   0x00015c    program     static C:\Users\USER\Desktop\ProjectEmbeddedSystems\assembly\ProjectRainfall.asm
+                     ROW2   0x000206    program     static C:\Users\USER\Desktop\ProjectEmbeddedSystems\assembly\ProjectRainfall.asm
+                     ROW3   0x00020d    program     static C:\Users\USER\Desktop\ProjectEmbeddedSystems\assembly\ProjectRainfall.asm
+                     ROW4   0x000214    program     static C:\Users\USER\Desktop\ProjectEmbeddedSystems\assembly\ProjectRainfall.asm
+                     WAIT   0x000029    program     static C:\Users\USER\Desktop\ProjectEmbeddedSystems\assembly\ProjectRainfall.asm
+                    WATER   0x000047    program     static C:\Users\USER\Desktop\ProjectEmbeddedSystems\assembly\ProjectRainfall.asm
+                   bar102   0x000103    program     static C:\Users\USER\Desktop\ProjectEmbeddedSystems\assembly\ProjectRainfall.asm
+                   bar128   0x000107    program     static C:\Users\USER\Desktop\ProjectEmbeddedSystems\assembly\ProjectRainfall.asm
+                   bar154   0x0000df    program     static C:\Users\USER\Desktop\ProjectEmbeddedSystems\assembly\ProjectRainfall.asm
+                   bar179   0x0000e3    program     static C:\Users\USER\Desktop\ProjectEmbeddedSystems\assembly\ProjectRainfall.asm
+                   bar205   0x0000e7    program     static C:\Users\USER\Desktop\ProjectEmbeddedSystems\assembly\ProjectRainfall.asm
+                   bar230   0x0000eb    program     static C:\Users\USER\Desktop\ProjectEmbeddedSystems\assembly\ProjectRainfall.asm
+                   bar255   0x0000f1    program     static C:\Users\USER\Desktop\ProjectEmbeddedSystems\assembly\ProjectRainfall.asm
+                    bar26   0x0000f7    program     static C:\Users\USER\Desktop\ProjectEmbeddedSystems\assembly\ProjectRainfall.asm
+                    bar51   0x0000fb    program     static C:\Users\USER\Desktop\ProjectEmbeddedSystems\assembly\ProjectRainfall.asm
+                    bar77   0x0000ff    program     static C:\Users\USER\Desktop\ProjectEmbeddedSystems\assembly\ProjectRainfall.asm
+             barographLUT   0x000018    program     static C:\Users\USER\Desktop\ProjectEmbeddedSystems\assembly\ProjectRainfall.asm
+                 check191   0x000111    program     static C:\Users\USER\Desktop\ProjectEmbeddedSystems\assembly\ProjectRainfall.asm
+                  check64   0x000117    program     static C:\Users\USER\Desktop\ProjectEmbeddedSystems\assembly\ProjectRainfall.asm
+                delay10us   0x0000a7    program     static C:\Users\USER\Desktop\ProjectEmbeddedSystems\assembly\ProjectRainfall.asm
+                 delay5ms   0x000217    program     static C:\Users\USER\Desktop\ProjectEmbeddedSystems\assembly\ProjectRainfall.asm
+        delay_1Second_ISR   0x00007c    program     static C:\Users\USER\Desktop\ProjectEmbeddedSystems\assembly\ProjectRainfall.asm
+              display7Seg   0x000030    program     static C:\Users\USER\Desktop\ProjectEmbeddedSystems\assembly\ProjectRainfall.asm
+             getLedValues   0x0001fd    program     static C:\Users\USER\Desktop\ProjectEmbeddedSystems\assembly\ProjectRainfall.asm
+              getMoisture   0x00010b    program     static C:\Users\USER\Desktop\ProjectEmbeddedSystems\assembly\ProjectRainfall.asm
+            getWaterLevel   0x0000ae    program     static C:\Users\USER\Desktop\ProjectEmbeddedSystems\assembly\ProjectRainfall.asm
+              highertable   0x0000b5    program     static C:\Users\USER\Desktop\ProjectEmbeddedSystems\assembly\ProjectRainfall.asm
+               lowertable   0x0000ca    program     static C:\Users\USER\Desktop\ProjectEmbeddedSystems\assembly\ProjectRainfall.asm
+                     main   0x000024    program     static C:\Users\USER\Desktop\ProjectEmbeddedSystems\assembly\ProjectRainfall.asm
+           mainOtherIters   0x000026    program     static C:\Users\USER\Desktop\ProjectEmbeddedSystems\assembly\ProjectRainfall.asm
+         manualIrrigation   0x000220    program     static C:\Users\USER\Desktop\ProjectEmbeddedSystems\assembly\ProjectRainfall.asm
+               tableHigh1   0x0000ba    program     static C:\Users\USER\Desktop\ProjectEmbeddedSystems\assembly\ProjectRainfall.asm
+               tableHigh2   0x0000bf    program     static C:\Users\USER\Desktop\ProjectEmbeddedSystems\assembly\ProjectRainfall.asm
+               tableHigh3   0x0000c4    program     static C:\Users\USER\Desktop\ProjectEmbeddedSystems\assembly\ProjectRainfall.asm
+                tableLow1   0x0000cf    program     static C:\Users\USER\Desktop\ProjectEmbeddedSystems\assembly\ProjectRainfall.asm
+                tableLow2   0x0000d4    program     static C:\Users\USER\Desktop\ProjectEmbeddedSystems\assembly\ProjectRainfall.asm
+                tableLow3   0x0000d9    program     static C:\Users\USER\Desktop\ProjectEmbeddedSystems\assembly\ProjectRainfall.asm
+                 testIfB1   0x00006e    program     static C:\Users\USER\Desktop\ProjectEmbeddedSystems\assembly\ProjectRainfall.asm
+                 testIfB2   0x000065    program     static C:\Users\USER\Desktop\ProjectEmbeddedSystems\assembly\ProjectRainfall.asm
+
+
+
+                              Symbols - Sorted by Address
+                     Name    Address   Location    Storage File                     
+                ---------  ---------  ---------  --------- ---------                
+                  LUTDIG1   0x000009    program     static C:\Users\USER\Desktop\ProjectEmbeddedSystems\assembly\ProjectRainfall.asm
+                  LUTDIG0   0x000014    program     static C:\Users\USER\Desktop\ProjectEmbeddedSystems\assembly\ProjectRainfall.asm
+             barographLUT   0x000018    program     static C:\Users\USER\Desktop\ProjectEmbeddedSystems\assembly\ProjectRainfall.asm
+                     main   0x000024    program     static C:\Users\USER\Desktop\ProjectEmbeddedSystems\assembly\ProjectRainfall.asm
+           mainOtherIters   0x000026    program     static C:\Users\USER\Desktop\ProjectEmbeddedSystems\assembly\ProjectRainfall.asm
+                     WAIT   0x000029    program     static C:\Users\USER\Desktop\ProjectEmbeddedSystems\assembly\ProjectRainfall.asm
+              display7Seg   0x000030    program     static C:\Users\USER\Desktop\ProjectEmbeddedSystems\assembly\ProjectRainfall.asm
+                  ADC_ISR   0x000042    program     static C:\Users\USER\Desktop\ProjectEmbeddedSystems\assembly\ProjectRainfall.asm
+                    WATER   0x000047    program     static C:\Users\USER\Desktop\ProjectEmbeddedSystems\assembly\ProjectRainfall.asm
+                    BASIN   0x000051    program     static C:\Users\USER\Desktop\ProjectEmbeddedSystems\assembly\ProjectRainfall.asm
+            ChannelSwitch   0x00005c    program     static C:\Users\USER\Desktop\ProjectEmbeddedSystems\assembly\ProjectRainfall.asm
+                 testIfB2   0x000065    program     static C:\Users\USER\Desktop\ProjectEmbeddedSystems\assembly\ProjectRainfall.asm
+                 testIfB1   0x00006e    program     static C:\Users\USER\Desktop\ProjectEmbeddedSystems\assembly\ProjectRainfall.asm
+           InitialiseTMR1   0x000074    program     static C:\Users\USER\Desktop\ProjectEmbeddedSystems\assembly\ProjectRainfall.asm
+        delay_1Second_ISR   0x00007c    program     static C:\Users\USER\Desktop\ProjectEmbeddedSystems\assembly\ProjectRainfall.asm
+           Initialization   0x00008e    program     static C:\Users\USER\Desktop\ProjectEmbeddedSystems\assembly\ProjectRainfall.asm
+                delay10us   0x0000a7    program     static C:\Users\USER\Desktop\ProjectEmbeddedSystems\assembly\ProjectRainfall.asm
+                     LOOP   0x0000a9    program     static C:\Users\USER\Desktop\ProjectEmbeddedSystems\assembly\ProjectRainfall.asm
+            getWaterLevel   0x0000ae    program     static C:\Users\USER\Desktop\ProjectEmbeddedSystems\assembly\ProjectRainfall.asm
+              highertable   0x0000b5    program     static C:\Users\USER\Desktop\ProjectEmbeddedSystems\assembly\ProjectRainfall.asm
+               tableHigh1   0x0000ba    program     static C:\Users\USER\Desktop\ProjectEmbeddedSystems\assembly\ProjectRainfall.asm
+               tableHigh2   0x0000bf    program     static C:\Users\USER\Desktop\ProjectEmbeddedSystems\assembly\ProjectRainfall.asm
+               tableHigh3   0x0000c4    program     static C:\Users\USER\Desktop\ProjectEmbeddedSystems\assembly\ProjectRainfall.asm
+               lowertable   0x0000ca    program     static C:\Users\USER\Desktop\ProjectEmbeddedSystems\assembly\ProjectRainfall.asm
+                tableLow1   0x0000cf    program     static C:\Users\USER\Desktop\ProjectEmbeddedSystems\assembly\ProjectRainfall.asm
+                tableLow2   0x0000d4    program     static C:\Users\USER\Desktop\ProjectEmbeddedSystems\assembly\ProjectRainfall.asm
+                tableLow3   0x0000d9    program     static C:\Users\USER\Desktop\ProjectEmbeddedSystems\assembly\ProjectRainfall.asm
+                   bar154   0x0000df    program     static C:\Users\USER\Desktop\ProjectEmbeddedSystems\assembly\ProjectRainfall.asm
+                   bar179   0x0000e3    program     static C:\Users\USER\Desktop\ProjectEmbeddedSystems\assembly\ProjectRainfall.asm
+                   bar205   0x0000e7    program     static C:\Users\USER\Desktop\ProjectEmbeddedSystems\assembly\ProjectRainfall.asm
+                   bar230   0x0000eb    program     static C:\Users\USER\Desktop\ProjectEmbeddedSystems\assembly\ProjectRainfall.asm
+                   bar255   0x0000f1    program     static C:\Users\USER\Desktop\ProjectEmbeddedSystems\assembly\ProjectRainfall.asm
+                    bar26   0x0000f7    program     static C:\Users\USER\Desktop\ProjectEmbeddedSystems\assembly\ProjectRainfall.asm
+                    bar51   0x0000fb    program     static C:\Users\USER\Desktop\ProjectEmbeddedSystems\assembly\ProjectRainfall.asm
+                    bar77   0x0000ff    program     static C:\Users\USER\Desktop\ProjectEmbeddedSystems\assembly\ProjectRainfall.asm
+                   bar102   0x000103    program     static C:\Users\USER\Desktop\ProjectEmbeddedSystems\assembly\ProjectRainfall.asm
+                   bar128   0x000107    program     static C:\Users\USER\Desktop\ProjectEmbeddedSystems\assembly\ProjectRainfall.asm
+              getMoisture   0x00010b    program     static C:\Users\USER\Desktop\ProjectEmbeddedSystems\assembly\ProjectRainfall.asm
+                 check191   0x000111    program     static C:\Users\USER\Desktop\ProjectEmbeddedSystems\assembly\ProjectRainfall.asm
+                  check64   0x000117    program     static C:\Users\USER\Desktop\ProjectEmbeddedSystems\assembly\ProjectRainfall.asm
+                       Q1   0x00011d    program     static C:\Users\USER\Desktop\ProjectEmbeddedSystems\assembly\ProjectRainfall.asm
+                       Q2   0x000132    program     static C:\Users\USER\Desktop\ProjectEmbeddedSystems\assembly\ProjectRainfall.asm
+                       Q3   0x000147    program     static C:\Users\USER\Desktop\ProjectEmbeddedSystems\assembly\ProjectRainfall.asm
+                       Q4   0x00015c    program     static C:\Users\USER\Desktop\ProjectEmbeddedSystems\assembly\ProjectRainfall.asm
+                      N13   0x000171    program     static C:\Users\USER\Desktop\ProjectEmbeddedSystems\assembly\ProjectRainfall.asm
+                      N26   0x000178    program     static C:\Users\USER\Desktop\ProjectEmbeddedSystems\assembly\ProjectRainfall.asm
+                      N38   0x00017f    program     static C:\Users\USER\Desktop\ProjectEmbeddedSystems\assembly\ProjectRainfall.asm
+                      N51   0x000186    program     static C:\Users\USER\Desktop\ProjectEmbeddedSystems\assembly\ProjectRainfall.asm
+                      N64   0x00018d    program     static C:\Users\USER\Desktop\ProjectEmbeddedSystems\assembly\ProjectRainfall.asm
+                      N77   0x000194    program     static C:\Users\USER\Desktop\ProjectEmbeddedSystems\assembly\ProjectRainfall.asm
+                      N89   0x00019b    program     static C:\Users\USER\Desktop\ProjectEmbeddedSystems\assembly\ProjectRainfall.asm
+                     N102   0x0001a2    program     static C:\Users\USER\Desktop\ProjectEmbeddedSystems\assembly\ProjectRainfall.asm
+                     N115   0x0001a9    program     static C:\Users\USER\Desktop\ProjectEmbeddedSystems\assembly\ProjectRainfall.asm
+                     N128   0x0001b0    program     static C:\Users\USER\Desktop\ProjectEmbeddedSystems\assembly\ProjectRainfall.asm
+                     N140   0x0001b7    program     static C:\Users\USER\Desktop\ProjectEmbeddedSystems\assembly\ProjectRainfall.asm
+                     N153   0x0001be    program     static C:\Users\USER\Desktop\ProjectEmbeddedSystems\assembly\ProjectRainfall.asm
+                     N166   0x0001c5    program     static C:\Users\USER\Desktop\ProjectEmbeddedSystems\assembly\ProjectRainfall.asm
+                     N179   0x0001cc    program     static C:\Users\USER\Desktop\ProjectEmbeddedSystems\assembly\ProjectRainfall.asm
+                     N191   0x0001d3    program     static C:\Users\USER\Desktop\ProjectEmbeddedSystems\assembly\ProjectRainfall.asm
+                     N204   0x0001da    program     static C:\Users\USER\Desktop\ProjectEmbeddedSystems\assembly\ProjectRainfall.asm
+                     N217   0x0001e1    program     static C:\Users\USER\Desktop\ProjectEmbeddedSystems\assembly\ProjectRainfall.asm
+                     N230   0x0001e8    program     static C:\Users\USER\Desktop\ProjectEmbeddedSystems\assembly\ProjectRainfall.asm
+                     N242   0x0001ef    program     static C:\Users\USER\Desktop\ProjectEmbeddedSystems\assembly\ProjectRainfall.asm
+                     N255   0x0001f6    program     static C:\Users\USER\Desktop\ProjectEmbeddedSystems\assembly\ProjectRainfall.asm
+             getLedValues   0x0001fd    program     static C:\Users\USER\Desktop\ProjectEmbeddedSystems\assembly\ProjectRainfall.asm
+                     ROW2   0x000206    program     static C:\Users\USER\Desktop\ProjectEmbeddedSystems\assembly\ProjectRainfall.asm
+                     ROW3   0x00020d    program     static C:\Users\USER\Desktop\ProjectEmbeddedSystems\assembly\ProjectRainfall.asm
+                     ROW4   0x000214    program     static C:\Users\USER\Desktop\ProjectEmbeddedSystems\assembly\ProjectRainfall.asm
+                 delay5ms   0x000217    program     static C:\Users\USER\Desktop\ProjectEmbeddedSystems\assembly\ProjectRainfall.asm
+                  LOOP5ms   0x00021b    program     static C:\Users\USER\Desktop\ProjectEmbeddedSystems\assembly\ProjectRainfall.asm
+         manualIrrigation   0x000220    program     static C:\Users\USER\Desktop\ProjectEmbeddedSystems\assembly\ProjectRainfall.asm
+
+
